@@ -1,0 +1,6 @@
+{
+  "name": "সাতটি তারার তিমির",
+  "description": "Smart Building Management & Accounting System for Satti Tarar Timir (সাতটি তারার তিমির) in Dhaka.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
